@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Times New Roman', Times, serif;
+  background-color: #f4f6f9;
+  color: #000;
+}
+
+/* Header */
+.head {
+  background-color: #0f6d87;
+  color: #ffffff;
+  padding: 20px 10px;
+  text-align: center;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 10px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  padding-bottom: 3px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.3s ease;
+}
+
+.nav a:hover {
+  border-color: rgb(37, 112, 204);
+}
+
+.head h1 {
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+
+/* Contact Layout */
+.contact-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 40px 20px;
+  animation: fadeUp 0.8s ease;
+}
+
+.contact-card {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 35px;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 900px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.15);
+}
+
+/* Photo */
+.photo-section {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.photo-section img {
+  width: 170px;
+  height: 170px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 3px solid #1f3c88;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.photo-section img:hover {
+  transform: scale(1.05) rotate(1deg);
+  box-shadow: 0 10px 25px rgba(31, 60, 136, 0.4);
+}
+
+/* Info */
+.info-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.info-section p {
+  font-size: 1rem;
+  display: flex;
+}
+
+.info-section span {
+  width: 140px;
+  font-weight: 600;
+  color: #1f3c88;
+}
+
+/* Message Card */
+.message-card {
+  grid-column: span 2;
+  margin-top: 20px;
+}
+
+.message-card h2 {
+  margin-bottom: 15px;
+}
+
+.message-card input,
+.message-card textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.message-card textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.message-card input:focus,
+.message-card textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 8px rgba(102, 126, 234, 0.6);
+}
+
+/* Button */
+.message-card button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.3s ease;
+}
+
+.message-card button:hover {
+  opacity: 0.9;
+}
+
+.message-card button:active {
+  transform: scale(0.97);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
